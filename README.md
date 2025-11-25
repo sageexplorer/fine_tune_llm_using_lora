@@ -235,11 +235,12 @@ This project is open source and available under the MIT License.
 
 ## 👤 Author
 
-**Sage**  
-*AI Enthusiast & QA Engineer*
+**Sage Rimal**  
+*AI Enthusiast & QA Engineer with 10+ years of experience*
 
-- 🌐 Website: [rapidlearning.ai](https://rapidlearning.ai)
-- 💼 Specialization: LLMs, RAG, Full-Stack Development
+- 🌐 Portfolio: [sagerimal.com](https://www.sagerimal.com/)
+- 🚀 AI Platform: [rapidlearning.ai](https://rapidlearning.ai)
+- 💼 Specialization: LLMs, RAG, Full-Stack Development, QA Architecture
 
 ---
 
